@@ -4,7 +4,7 @@
 - **Formaður** Hallur Víkingur Þorsteinsson
 - **Gjaldkeri** Ari Guðmundsson
 - **Ritari** Bóas Kár Garski Ketilsson 
-\
+\ \ 
 Netfang: ato.nemendafelag hja gmail.com
 ## Um ÁTÓ
 ÁTÓ var upprunalega nemendafélag Tæknifræðinema undir Háskóla Íslands. 
