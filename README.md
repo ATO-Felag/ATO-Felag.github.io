@@ -10,7 +10,7 @@ Eftir lokun Tæknifræðideildar var ÁTÓ endurskilgreint sem almenn félagasam
 öllum þeim sem hafa numið Verk- eða Tæknifræði að ganga í samtökin gjaldfrjálst.
 Meðlimir hafa allir rödd og geta komið með tillögur til félagsins.
 
-[Lög ÁTÓ](Lög Átó 2026-20xx (Undirritað).pdf)
+[Lög ÁTÓ](https://github.com/ATO-Felag/ATO-Felag.github.io/blob/work/Lög%20Átó%202026-20xx%20(Undirritað).pdf)
 
 ## Markmið
 Með ÁTÓ viljum við halda félagsskap. 
