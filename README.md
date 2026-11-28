@@ -1,10 +1,11 @@
-# ÁTÓ
+<!-- # ÁTÓ -->
 ![Logo](Ato_logo.jpg)
 ## Stjórn
 - **Formaður** Hallur Víkingur Þorsteinsson
 - **Gjaldkeri** Ari Guðmundsson
-- **Ritari** Bóas Kár Garski Ketilsson
-
+- **Ritari** Bóas Kár Garski Ketilsson 
+\
+Netfang: ato.nemendafelag hja gmail.com
 ## Um ÁTÓ
 ÁTÓ var upprunalega nemendafélag Tæknifræðinema undir Háskóla Íslands. 
 Eftir lokun Tæknifræðideildar var ÁTÓ endurskilgreint sem almenn félagasamtök og býðst
@@ -26,3 +27,4 @@ Meðlimir geta haldið vísindaferðir á sinn vinnustað fyrir aðra meðlimi.
 ÁTÓ er að skoða möguleika á því að leigja atvinnuhúsnæði fyrir meðlimi, einskonar 'maker/hacker-space'.
 Kostnaður myndi deilast á þá sem vilja taka þátt. 
 Þetta mál er í vinnslu.
+
