@@ -1,4 +1,5 @@
 # ÁTÓ
+![Logo](Ato_logo.jpg)
 ## Stjórn
 - **Formaður** Hallur Víkingur Þorsteinsson
 - **Gjaldkeri** Ari Guðmundsson
