@@ -27,4 +27,6 @@ Meðlimir geta haldið vísindaferðir á sinn vinnustað fyrir aðra meðlimi.
 ÁTÓ er að skoða möguleika á því að leigja atvinnuhúsnæði fyrir meðlimi, einskonar 'maker/hacker-space'.
 Kostnaður myndi deilast á þá sem vilja taka þátt. 
 Þetta mál er í vinnslu.
-
+\ \
+Samkvæmt kosningu nýskráðra meðlima úr hittingi "Jarðaför Tæknifræðideildar" er
+stór meirihluti tilbúinn að greiða valkvætt gjald fyrir aðstöðu.
